@@ -1,0 +1,4 @@
+interface:
+  display_name: "像素游戏工作室 V2.0"
+  short_description: "用 Canvas 或 Phaser 制作像素游戏，支持三种素材模式、试玩与循环优化"
+  default_prompt: "使用 $pixel-game-studio 制作一款 2D 像素游戏，按需求选择引擎和素材模式，实际试玩并循环优化。"
